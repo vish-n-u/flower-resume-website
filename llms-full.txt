@@ -84,12 +84,12 @@ Get started See how it works
 No credit card  ·  No watermarks  ·  Unlimited downloads
 Trusted by job seekers applying to
 Microsoft Walmart Framer Instagram Huawei
-10,000+
+500+
 Resumes created
 $0
 Forever free
-100%
-ATS friendly
+ATS
+friendly templates
 No limits
 Unlimited downloads
 Simple Process
@@ -1329,7 +1329,7 @@ JOB AD · Marketing Coordinator Glow & Co. skincare (example)
 We're looking for a Marketing Coordinator to grow our community on Instagram. You'll plan and publish content in Canva, work with micro-influencers on product launches, run small Meta Ads campaigns, and report results every week in GA4. You're organised, write clear captions and love data. Nice to have: email marketing (Klaviyo).
 Tools Skills What you'll do Nice to have
 What the colours tell you:
-- The job title goes into your summary word for word.
+- The job title goes into your summary word for word. In Jobscan's data, resumes whose title matched the job listing got interviews 10.6 times as often (Jobscan).
 - Words that come first or repeat matter most. Here, that's Instagram and content.
 - "Nice to have" is a bonus, not a requirement. Don't panic about it.
 - The verbs tell you the level. "Coordinate" and "support" mean entry-level; "own" and "lead" mean they want experience.
@@ -1429,7 +1429,7 @@ Yes, for skills, tools and job titles you really have: use the posting's exact t
 Can I use ChatGPT to tailor my resume? +
 Yes, if you give it rules: use only facts already in your resume, keep job titles, employers and dates unchanged, and list anything you don't have as a gap instead of adding it. Then check every line yourself, because AI tools tend to invent numbers and tools.
 How long does tailoring a resume take? +
-Doing it fully by hand can take the best part of an hour per application, especially the first few times. With a saved master resume and an AI first draft, most of the time goes into reviewing and fact-checking, often around 10 minutes.
+Usually between 10 and 30 minutes. Toptal's guide puts a full tailoring pass at around 30 minutes and a light pass (summary and skills only) at about 10. In Enhancv's data on more than 70,000 tailored resumes, a typical tailoring session took 9 minutes for a close-fit job and 15 for a stretch role. Sources: Toptal, Enhancv.
 What if I don't meet every requirement? +
 Apply when you meet most of the core requirements. Lead with your closest matching experience, leave out what you don't have, and state real equivalents plainly in your summary (for example, years of experience in place of a specific degree).
 Is tailoring a CV the same as tailoring a resume? +
@@ -1912,8 +1912,8 @@ Not every word in a job ad matters equally. In rough order of importance:
 - Hard skills: things you can be tested on, like SQL, bookkeeping, A/B testing or SEO.
 - Tools and software: Excel, Tableau, Salesforce, Figma, Canva.
 - Certifications and licences: CPA, PMP, Google Analytics certification, a driving licence.
-- The job title and its level: "Junior Data Analyst" is a keyword in its own right.
-- Soft skills like "stakeholder communication". They matter, but recruiters rarely search for them, so show them through your bullets instead of listing them.
+- The job title and its level: "Junior Data Analyst" is a keyword in its own right. In Jobscan's data, resumes whose title matched the job listing got interviews 10.6 times as often (Jobscan).
+- Soft skills like "stakeholder communication". They matter, but they aren't what recruiters usually filter by: in a 2025 survey of 1,013 HR professionals, the most common ATS filters were experience level (73%), hard skills (64.9%) and previous job titles (59.2%) (Jobseeker). So show soft skills through your bullets instead of listing them.
 ## The example job ad
 Here's a fictional posting, already marked up: tools in yellow, skills in green, and the nice-to-haves dashed.
 JOB AD · Junior Data Analyst Lumen Retail (example)
@@ -1927,7 +1927,7 @@ Words that appear more than once, or in the first sentences, are the ones the hi
 A recruiter searching "Power BI" may not find "PowerBI" or "Microsoft BI tools". Match the ad's spelling, capitalisation and spacing.
 For acronyms, write the full term once with the short form in brackets, like Google Analytics 4 (GA4) or search engine optimisation (SEO). That way you match whichever version someone searches for.
 ## Step 4: Check 3–5 similar job ads
-One ad can be quirky. Open a few postings for the same title and note which keywords keep coming back. Those are the core keywords for the role, and they belong on your master resume, not just this application. An example tally:
+One ad can be quirky. Open a few postings for the same title and note which keywords keep coming back. Those are the core keywords for the role, and they belong on your master resume, not just this application. Here's what a tally could look like (made-up numbers, to show the idea):
 Keyword | In this ad | In 4 similar ads | Verdict
 SQL | Required, ×2 | 4 of 4 | Core
 Excel | Required | 4 of 4 | Core
@@ -1948,7 +1948,7 @@ Wrote SQL queries and built a weekly Tableau dashboard of store sales used by 4 
 For a full worked example of rewriting a resume around one ad, see how to tailor your resume to a job description.
 ## How many keywords is enough?
 There's no magic number. Aim to cover every required keyword you genuinely have, and the nice-to-haves you can back up. Repeating a keyword ten times doesn't help; a recruiter reads the result, and stuffed resumes read badly.
-Don't hide keywords in white text. Many ATS show recruiters the plain text of your resume, so hidden words become visible, and it looks like what it is.
+Don't hide keywords in white text. When an ATS reads your resume it strips the formatting, so white text shows up as normal text to the recruiter reviewing it (Built In). And it looks like what it is.
 ## Shortcuts
 - Ask ChatGPT to list the required skills, tools and nice-to-haves from the ad, using the ad's exact wording. Then check the list against the ad yourself. Our ChatGPT tailoring guide has the prompts.
 - Use Flower Resume: paste the ad and it pulls out the required and nice-to-have keywords, then shows how well your resume covers them (Low, Fair or Strong match) as you edit. Free, including the AI.
@@ -1959,9 +1959,9 @@ There's no fixed number. Cover every required keyword in the job description tha
 Should I use the exact words from the job description? +
 Yes, for skills, tools and job titles you really have. Match the posting's spelling and capitalisation so recruiters find you when they search, but don't copy whole sentences.
 Do soft skills count as resume keywords? +
-They matter, but recruiters rarely search for them. Show soft skills like stakeholder communication through results in your bullets rather than listing them in your skills section.
+They matter, but recruiters mostly filter by experience level, hard skills and job titles (2025 Jobseeker survey of 1,013 HR professionals). Show soft skills like stakeholder communication through results in your bullets rather than listing them in your skills section.
 Is it OK to hide keywords in white text? +
-No. Many applicant tracking systems show recruiters the plain text of your resume, so hidden words become visible, and it looks like an attempt to game the system.
+No. When an applicant tracking system reads your resume it strips the formatting, so white text shows up as normal text to the recruiter, and it looks like an attempt to game the system.
 How should I write acronyms on my resume? +
 Write the full term once with the acronym in brackets, for example Google Analytics 4 (GA4) or search engine optimisation (SEO), so you match whichever version a recruiter searches for.
 Ready to tailor your resume? Create your first in under 2 minutes — free, no limits.
