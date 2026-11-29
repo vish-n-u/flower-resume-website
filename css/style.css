@@ -135,3 +135,54 @@ body.menu-open {
     margin: -6px;
   }
 }
+
+/* ===== Blog: illustration, prompt steps, animated example, "how we checked" (ChatGPT post) ===== */
+.post-hero-img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid #fef3c7}
+.post-hero-sm{display:none}
+@media (max-width:600px){.post-hero-lg{display:none}.post-hero-sm{display:block}}
+.post-hero .pen-circle{stroke-dasharray:1;stroke-dashoffset:1;animation:fr-draw .9s ease-out .6s forwards}
+.post-hero .pen-note{opacity:0;animation:fr-fadein .5s ease-out 1.6s forwards}
+@keyframes fr-draw{to{stroke-dashoffset:0}}
+@keyframes fr-fadein{to{opacity:1}}
+
+.prompt-steps{list-style:none;padding:0;margin:0 0 32px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;counter-reset:fr-step}
+.prompt-steps li{border:1px solid #e2e8f0;border-radius:12px;padding:12px 10px;font-size:13px;line-height:1.35;color:#1e293b;background:#fff;counter-increment:fr-step}
+.prompt-steps li::before{content:counter(fr-step);display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#fef9c3;color:#854d0e;font-weight:700;font-size:12px;margin-bottom:6px}
+@media (max-width:600px){.prompt-steps{grid-template-columns:1fr}.prompt-steps li{display:flex;gap:10px;align-items:center}.prompt-steps li::before{margin:0;flex-shrink:0}}
+
+.demo{margin:18px 0 22px;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;background:#fff}
+.demo-steps{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #e2e8f0;background:#f8fafc}
+.demo .ds{font:inherit;font-size:12px;font-weight:500;color:#94a3b8;background:none;border:0;padding:10px 6px;cursor:pointer;border-bottom:3px solid transparent;transition:color .3s,border-color .3s}
+.demo .ds.on{color:#1e293b;border-bottom-color:#facc15}
+.demo-stage{display:grid;padding:18px 20px}
+.demo .dp{grid-area:1/1;opacity:0;transform:translateY(6px);transition:opacity .45s,transform .45s;pointer-events:none}
+.demo .dp.on{opacity:1;transform:none;pointer-events:auto}
+.demo .dp small{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px}
+.demo .dp small.red{color:#dc2626}
+.demo .dp small.green{color:#15803d}
+.demo .dp p{font-size:16px;line-height:1.7;color:#1e293b;margin:0}
+.demo .typed{min-height:3.4em}
+.demo .flag{border-radius:4px;padding:0 2px;transition:background .3s}
+.demo .flag::after{content:attr(data-n);font-size:10px;font-weight:700;color:#fff;background:#dc2626;border-radius:50%;width:15px;height:15px;display:inline-flex;align-items:center;justify-content:center;vertical-align:super;margin-left:2px;opacity:0;transition:opacity .3s}
+.demo .flag.hit{background:#fee2e2;box-shadow:inset 0 -2px 0 #f87171}
+.demo .flag.hit::after{opacity:1}
+.demo .flags{margin:12px 0 0;padding-left:20px;font-size:13px;line-height:1.6;color:#475569;list-style:decimal}
+.demo .flags li{opacity:0;transform:translateX(-4px);transition:opacity .3s,transform .3s}
+.demo .flags li.hit{opacity:1;transform:none}
+.demo-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid #e2e8f0;background:#f8fafc}
+.demo .replay{font:inherit;font-size:12.5px;font-weight:600;color:#a16207;background:none;border:0;cursor:pointer;padding:4px 0}
+@media (max-width:600px){.demo-steps{grid-template-columns:repeat(2,1fr)}}
+
+.howchecked{border:1px solid #e2e8f0;border-radius:16px;padding:22px 22px 16px;background:#fcfcfd}
+.howchecked ul{list-style:none;padding:0;margin:0 0 6px}
+.howchecked li{padding:10px 0;border-top:1px solid #f1f5f9;font-size:14.5px;line-height:1.65;color:#475569}
+.pill{display:inline-block;font-size:11px;font-weight:600;border-radius:999px;padding:1px 9px;margin-right:4px;vertical-align:1px}
+.pill-ok{background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0}
+.pill-ex{background:#fefce8;color:#854d0e;border:1px solid #fef08a}
+.pill-no{background:#f1f5f9;color:#475569;border:1px solid #e2e8f0}
+
+@media (prefers-reduced-motion:reduce){
+  .post-hero .pen-circle{animation:none;stroke-dashoffset:0}
+  .post-hero .pen-note{animation:none;opacity:1}
+  .demo .dp,.demo .flag,.demo .flag::after,.demo .flags li,.demo .ds{transition:none}
+}

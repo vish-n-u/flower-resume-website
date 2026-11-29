@@ -1791,18 +1791,24 @@ URL: https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt
 
 AI & Resumes
 # How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
-November 29, 2026 · 5 min read · By Flower Resume
+November 29, 2026 · 7 min read · By Flower Resume
+What we checked and what we didn't: see how we checked this guide.
 Key takeaways
-- ChatGPT is good at rewording and bad at knowing what's true. You supply the facts; it supplies the speed.
+- ChatGPT is good at rewording, but it can't know what's true about your career. You supply the facts; it supplies the speed.
 - Work in steps: pull keywords from the job ad, check your gaps, then rewrite with strict rules.
-- Always ask it to list anything it added that wasn't in your original resume, then remove it.
-- Take personal details out before pasting, and put the result back into a clean, single-column resume template.
-Ask ChatGPT to "tailor my resume to this job" and you'll often get something that sounds impressive and is partly fiction: a promotion you never had, a percentage nobody measured, a tool you've never opened.
-That's not a reason to avoid it. It's a reason to give it rules. Below are five prompts that turn ChatGPT into a fast, honest tailoring assistant, plus the mistakes to catch before a recruiter does. They work in other AI chat tools too.
+- Ask it to list anything it added that wasn't in your original, then read every line yourself.
+- Take personal details out before pasting, and put the result into a simple, single-column resume.
+- Pull out the keywords
+- Check your gaps
+- Tailor, with rules
+- Tighten the summary
+- Make it confess
+ChatGPT doesn't know your career. Ask it to "tailor my resume to this job" with no instructions, and it can fill gaps with things that sound good but aren't true: a bigger role than you had, a percentage nobody measured, a tool you've never used.
+That's not a reason to avoid it. It's a reason to give it rules. Below are five prompts that keep it honest, and the mistakes to catch before a recruiter does. They're written for ChatGPT; other AI chat tools should handle them similarly, but we haven't tested each one.
 ## Before you start
 - Have a master resume. One long document with every job, project and result you could ever use. ChatGPT can only pick from what you give it.
-- Remove personal details. Take out your phone number, email and home address before pasting. ChatGPT doesn't need them to rewrite bullets.
-- Check your data settings if you don't want your chats used to improve the AI. Most AI chat tools let you turn this off.
+- Remove personal details. Take out your phone number, email and home address before pasting. They aren't needed to rewrite bullets.
+- Decide about training. On ChatGPT's Free, Plus and Pro plans, your chats can be used to train OpenAI's models by default. To stop that, go to Settings → Data controls and turn off "Improve the model for everyone". Or use a Temporary Chat: those aren't used for training and are deleted after 30 days. (Checked against OpenAI's help pages, November 2026.)
 ## Prompt 1: Pull out the keywords
 Start with the job, not your resume. This gives you a checklist to judge everything else against.
 From the job description below, list:
@@ -1813,14 +1819,14 @@ Use the job description's exact wording. Don't add anything that isn't in it.
 
 JOB DESCRIPTION:
 [paste here]
-Skim the list against the ad. If it adds a skill the ad never mentions, cross it out. More on reading job ads in how to find keywords in a job description.
+Check the list against the ad. If it includes a skill the ad never mentions, cross it out. More on reading job ads in how to find keywords in a job description.
 ## Prompt 2: Check your gaps (before any rewriting)
 Compare my resume with that keyword list. Make a table with three columns: Keyword, Is it in my resume? (Yes / Partly / No), and Where.
 Don't rewrite anything yet.
 
 MY RESUME:
 [paste here]
-This is the most useful step, and the one people skip. The "No" rows are things you leave off. The "Partly" rows are often real experience you described badly.
+The "No" rows are things you leave off. The "Partly" rows are often real experience you described too briefly.
 ## Prompt 3: Tailor, with rules
 Now rewrite my summary, bullet points and skills so they match the job's wording.
 
@@ -1833,43 +1839,57 @@ Rules:
 - Keep each bullet under 25 words. Avoid words like "spearheaded", "leveraged" and "synergy".
 ## Prompt 4: Tighten the summary
 Write 3 versions of my resume summary for this job, each under 50 words. Include the exact job title and my two strongest matching skills. Plain language, no buzzwords.
-Pick one, then edit it until it sounds like you'd say it out loud.
+Pick one, then edit it until it sounds like something you'd say out loud.
 ## Prompt 5: Make it confess
 Compare your tailored version with my original resume. List every number, tool, skill, title or claim in the new version that is not in my original. Quote each one.
-Delete everything on that list unless you can prove it. Then read the whole thing once more yourself; this prompt catches most invented details, not all of them.
-## What ChatGPT gets wrong (and how to spot it)
-Here's a typical "no rules" rewrite of an honest bullet, and the fix:
-Your original
+Delete anything on that list you can't back up. Treat this as a second check, not a guarantee: an AI can miss things it added itself. Your own read-through is the real check.
+## What to watch for
+Here's the kind of rewrite to watch for, and how Prompt 5 catches it. We wrote this example to show the pattern; it isn't a saved ChatGPT output.
+1 · Your original
+2 · AI, no rules
+3 · Prompt 5 check
+4 · Fixed
 Wrote the marketing club's weekly newsletter for 600 members.
-AI without rules (illustration)
 Spearheaded a data-driven email strategy that boosted engagement by 45% across 600+ stakeholders.
-With rules, then checked
+- "Spearheaded": you wrote it, you didn't lead a team
+- "Data-driven strategy": no data or strategy in the original
+- "45%": never measured
+- "Stakeholders": they were club members
 Wrote and sent the marketing club's weekly email newsletter to 600 members, keeping updates short and clear.
-The 45% was invented, and "stakeholders" turned club members into something they weren't. Watch for these patterns:
+↻ Replay
+The 45% was never measured, and "stakeholders" turned club members into something they weren't. The patterns to look for:
 Problem | How to spot it | Fix
-Invented numbers | A % or total you never measured | Delete it or use your real number
+Invented numbers | A % or total you never measured | Delete it, or use your real number
 Inflated roles | "Led", "owned", "spearheaded" for work you supported | Use the verb that matches what you did
-Tools you never used | Skills copied from the ad into your bullets | Run Prompt 5; remove them
+Tools you never used | Skills from the ad showing up in your bullets | Run Prompt 5 and remove them
 Copied sentences | Whole phrases lifted from the job ad | Keep the keyword, rewrite the sentence
 Every bullet sounds the same | Same shape, same verbs, same length | Rewrite two or three in your own words
-For more on keeping AI-written text sounding human, read how to use AI without sounding like AI.
+For more on keeping AI-written text sounding like you, read how to use AI without sounding like AI.
 ## Put it back into a proper resume
-ChatGPT gives you text, not a resume. Paste the result into a clean, single-column template (the layout applicant tracking systems read most reliably), check the formatting, and export a PDF with a sensible file name like Firstname-Lastname-Resume.pdf.
-## When a dedicated tool is faster
-If you're tailoring for a handful of jobs, ChatGPT and these prompts are plenty. If you're applying to many, the copy-paste-check-reformat loop adds up. That's the gap Flower Resume fills: you save your experience once, paste each job ad, see which keywords you cover (Low, Fair or Strong match), get a tailored draft from your saved profile, and download a formatted PDF with no watermark.
-It's free, including the AI. You still review every line, same as with ChatGPT.
-Daisy's rule AI is sunshine: great for growth, but you still need roots. Every line should be something you've actually done.
+ChatGPT gives you text, not a formatted resume. Paste the result into a simple, single-column layout (generally the safest choice for applicant tracking systems), check the formatting, and export a PDF with a clear file name like Firstname-Lastname-Resume.pdf.
+## ChatGPT or a dedicated tool?
+If you're applying to a handful of jobs, ChatGPT and these prompts are enough. If you're applying to many, the copy, paste, check and reformat loop takes time each round.
+Flower Resume puts those steps in one place: you save your experience once, paste each job ad, see which keywords you cover (Low, Fair or Strong match), get a tailored draft from your saved profile, and download a formatted PDF with no watermark.
+It's free, including the AI (an hourly fair-use limit prevents abuse). It uses AI too, so the same rule applies: review every line before you send it.
+## How we checked this guide
+We'd rather tell you what we know and what we don't than oversell. Here's where each part of this guide comes from:
+- Checked ChatGPT's training setting. The steps (Settings → Data controls → "Improve the model for everyone", and Temporary Chat) come from OpenAI's help pages, checked 29 November 2026. Settings menus change, so look for those names if the layout moves.
+- Example The "no rules" rewrite. We wrote it to show the kind of change to look for. It isn't a saved ChatGPT output, and we don't claim ChatGPT does this every time.
+- Not tested Other AI chat tools. The prompts are written for ChatGPT. Other tools should handle them similarly, but we haven't tested each one.
+- Not a guarantee Prompt 5. Asking the AI to list what it added is a useful second check, but we haven't measured how much it catches. An AI can miss things it added itself, so read the result yourself.
+- Our product Flower Resume's free plan. Everything is free, including the AI, with an hourly fair-use limit on AI requests. It uses AI too, so the same rule applies: review every line.
+Spotted something out of date? Tell us and we'll fix it.
 ## Frequently asked questions
 Is it OK to use ChatGPT to tailor my resume? +
 Yes, as an editor of your real experience, not a source of new experience. Give it rules, such as using only facts already in your resume, and check every line before you send it.
 Can recruiters tell if ChatGPT wrote my resume? +
-Generic, buzzword-heavy text is easy to spot. Editing the draft into your own words, keeping your real numbers and cutting phrases like "spearheaded" makes it read like you.
+There's no reliable way to tell who or what wrote a resume. But generic, buzzword-heavy lines read as generic either way, so edit the draft into your own words and keep your real numbers.
 Is it safe to paste my resume into ChatGPT? +
-Remove your phone number, email and home address first; they aren't needed for rewriting. If you don't want your chats used to improve the AI, check your data settings.
+Remove your phone number, email and home address first; they aren't needed for rewriting. If you don't want your chats used for training, turn off "Improve the model for everyone" in Settings → Data controls, or use a Temporary Chat.
 What is the best ChatGPT prompt for tailoring a resume? +
-One with rules: use only facts in my resume, keep job titles and dates unchanged, use the job's exact words for skills I have, and list gaps instead of filling them. Then ask it to list anything it added that wasn't in your original.
+One with rules: use only facts in my resume, keep job titles and dates unchanged, use the job's exact words for skills I have, and list gaps instead of filling them. Then ask it to list anything it added that wasn't in your original, and read the result yourself.
 Do I need a paid ChatGPT plan to tailor my resume? +
-No. The prompts in this guide only need you to paste text into a chat, so they don't rely on any paid features.
+No. These prompts only need you to paste text into a chat. The free plan has usage limits, so a long session may need a break.
 Ready to tailor your resume? Create your first in under 2 minutes — free, no limits.
 
 ---

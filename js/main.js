@@ -82,3 +82,42 @@ function updateTableHints() {
 updateTableHints();
 window.addEventListener('resize', updateTableHints);
 window.addEventListener('load', updateTableHints);
+
+// Animated example (blog posts with a #demo figure)
+(function(){
+  var demo=document.getElementById('demo'); if(!demo) return;
+  var tabs=[].slice.call(demo.querySelectorAll('.ds')), panes=[].slice.call(demo.querySelectorAll('.dp'));
+  var typed=demo.querySelector('.typed'), full=typed.textContent;
+  var flags=[].slice.call(demo.querySelectorAll('.flag')), items=[].slice.call(demo.querySelectorAll('.flags li'));
+  var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timers=[], cur=0;
+  function clear(){timers.forEach(clearTimeout); timers=[];}
+  function later(fn,ms){timers.push(setTimeout(fn,ms));}
+  function show(i,auto){
+    cur=i;
+    tabs.forEach(function(t,k){t.classList.toggle('on',k===i); t.setAttribute('aria-selected',k===i);});
+    panes.forEach(function(p,k){p.classList.toggle('on',k===i);});
+    if(i===1){
+      if(reduce||!auto){typed.textContent=full;}
+      else{typed.textContent=''; var n=0; (function step(){ if(n<=full.length){typed.textContent=full.slice(0,n); n+=2; later(step,28);} })();}
+    }
+    if(i===2){
+      flags.forEach(function(f){f.classList.remove('hit');}); items.forEach(function(li){li.classList.remove('hit');});
+      flags.forEach(function(f,k){ if(reduce||!auto){f.classList.add('hit'); items[k].classList.add('hit');} else later(function(){f.classList.add('hit'); items[k].classList.add('hit');},500+k*650); });
+    }
+  }
+  function play(){
+    clear(); show(0,true);
+    if(reduce) return;
+    later(function(){show(1,true);},2200);
+    later(function(){show(2,true);},6200);
+    later(function(){show(3,true);},11000);
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){clear(); show(+t.dataset.i,false);});});
+  demo.querySelector('.replay').addEventListener('click',play);
+  // start when scrolled into view, once
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){play(); io.disconnect();} },{threshold:.5}); io.observe(demo);
+  } else play();
+  show(0,false);
+})();
