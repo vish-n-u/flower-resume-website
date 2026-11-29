@@ -912,6 +912,14 @@ URL: https://flower-resume.com/blog/
 Blog
 # Resume Tips That Actually Work
 No fluff. Just practical advice to help you write better resumes and land more interviews.
+💬
+## How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
+Five prompts that make ChatGPT a fast, honest tailoring assistant, and how to catch the things it makes up.
+November 2026 · 5 min read Read →
+🔎
+## How to Find Keywords in a Job Description (and Which Ones Matter)
+A ten-minute method to pull the right keywords out of any job ad, rank them, and use them without stuffing.
+November 2026 · 5 min read Read →
 🔍
 ## How Recruiters Actually Read Your Resume: What the Research Says
 The 7.4-second skim, how ATS filtering really works, title matching, and AI-written resumes, from the studies themselves.
@@ -1387,7 +1395,7 @@ Never change
 - Degrees and certifications
 - Numbers and results
 ## Can I just use ChatGPT for this?
-Yes, and it's a good shortcut, if you give it rules. Without them it tends to invent numbers ("boosted engagement by 42%"), add tools you've never touched, and reach for the same buzzwords as everyone else. This prompt keeps it honest:
+Yes, and it's a good shortcut, if you give it rules. Without them it tends to invent numbers ("boosted engagement by 42%"), add tools you've never touched, and reach for the same buzzwords as everyone else. This prompt keeps it honest (the full ChatGPT guide has four more):
 Here is my resume and a job description. Rewrite my summary, bullet points and skills so they match the job's wording.
 
 Rules:
@@ -1775,3 +1783,165 @@ Two or three at most: for example LinkedIn, Indeed and one niche board for your 
 How do I track job applications? +
 A spreadsheet is enough: company, role, link, date applied, status, contact and next follow-up date. Review it at the start of every weekly session.
 Start applying smarter today. Tailored resumes in under 2 minutes, completely free.
+
+---
+
+# How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
+URL: https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt
+
+AI & Resumes
+# How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
+November 29, 2026 · 5 min read · By Flower Resume
+Key takeaways
+- ChatGPT is good at rewording and bad at knowing what's true. You supply the facts; it supplies the speed.
+- Work in steps: pull keywords from the job ad, check your gaps, then rewrite with strict rules.
+- Always ask it to list anything it added that wasn't in your original resume, then remove it.
+- Take personal details out before pasting, and put the result back into a clean, single-column resume template.
+Ask ChatGPT to "tailor my resume to this job" and you'll often get something that sounds impressive and is partly fiction: a promotion you never had, a percentage nobody measured, a tool you've never opened.
+That's not a reason to avoid it. It's a reason to give it rules. Below are five prompts that turn ChatGPT into a fast, honest tailoring assistant, plus the mistakes to catch before a recruiter does. They work in other AI chat tools too.
+## Before you start
+- Have a master resume. One long document with every job, project and result you could ever use. ChatGPT can only pick from what you give it.
+- Remove personal details. Take out your phone number, email and home address before pasting. ChatGPT doesn't need them to rewrite bullets.
+- Check your data settings if you don't want your chats used to improve the AI. Most AI chat tools let you turn this off.
+## Prompt 1: Pull out the keywords
+Start with the job, not your resume. This gives you a checklist to judge everything else against.
+From the job description below, list:
+1. Required skills and tools
+2. Nice-to-have skills and tools
+3. The exact job title
+Use the job description's exact wording. Don't add anything that isn't in it.
+
+JOB DESCRIPTION:
+[paste here]
+Skim the list against the ad. If it adds a skill the ad never mentions, cross it out. More on reading job ads in how to find keywords in a job description.
+## Prompt 2: Check your gaps (before any rewriting)
+Compare my resume with that keyword list. Make a table with three columns: Keyword, Is it in my resume? (Yes / Partly / No), and Where.
+Don't rewrite anything yet.
+
+MY RESUME:
+[paste here]
+This is the most useful step, and the one people skip. The "No" rows are things you leave off. The "Partly" rows are often real experience you described badly.
+## Prompt 3: Tailor, with rules
+Now rewrite my summary, bullet points and skills so they match the job's wording.
+
+Rules:
+- Use only facts that are already in my resume. Do not add numbers, tools or results I haven't given you.
+- Keep my job titles, employers and dates exactly as they are.
+- Use the job's exact words for skills and tools I really have.
+- If the job asks for something I don't have, list it under "Gaps" instead of adding it.
+- Put the most relevant bullet first under each job.
+- Keep each bullet under 25 words. Avoid words like "spearheaded", "leveraged" and "synergy".
+## Prompt 4: Tighten the summary
+Write 3 versions of my resume summary for this job, each under 50 words. Include the exact job title and my two strongest matching skills. Plain language, no buzzwords.
+Pick one, then edit it until it sounds like you'd say it out loud.
+## Prompt 5: Make it confess
+Compare your tailored version with my original resume. List every number, tool, skill, title or claim in the new version that is not in my original. Quote each one.
+Delete everything on that list unless you can prove it. Then read the whole thing once more yourself; this prompt catches most invented details, not all of them.
+## What ChatGPT gets wrong (and how to spot it)
+Here's a typical "no rules" rewrite of an honest bullet, and the fix:
+Your original
+Wrote the marketing club's weekly newsletter for 600 members.
+AI without rules (illustration)
+Spearheaded a data-driven email strategy that boosted engagement by 45% across 600+ stakeholders.
+With rules, then checked
+Wrote and sent the marketing club's weekly email newsletter to 600 members, keeping updates short and clear.
+The 45% was invented, and "stakeholders" turned club members into something they weren't. Watch for these patterns:
+Problem | How to spot it | Fix
+Invented numbers | A % or total you never measured | Delete it or use your real number
+Inflated roles | "Led", "owned", "spearheaded" for work you supported | Use the verb that matches what you did
+Tools you never used | Skills copied from the ad into your bullets | Run Prompt 5; remove them
+Copied sentences | Whole phrases lifted from the job ad | Keep the keyword, rewrite the sentence
+Every bullet sounds the same | Same shape, same verbs, same length | Rewrite two or three in your own words
+For more on keeping AI-written text sounding human, read how to use AI without sounding like AI.
+## Put it back into a proper resume
+ChatGPT gives you text, not a resume. Paste the result into a clean, single-column template (the layout applicant tracking systems read most reliably), check the formatting, and export a PDF with a sensible file name like Firstname-Lastname-Resume.pdf.
+## When a dedicated tool is faster
+If you're tailoring for a handful of jobs, ChatGPT and these prompts are plenty. If you're applying to many, the copy-paste-check-reformat loop adds up. That's the gap Flower Resume fills: you save your experience once, paste each job ad, see which keywords you cover (Low, Fair or Strong match), get a tailored draft from your saved profile, and download a formatted PDF with no watermark.
+It's free, including the AI. You still review every line, same as with ChatGPT.
+Daisy's rule AI is sunshine: great for growth, but you still need roots. Every line should be something you've actually done.
+## Frequently asked questions
+Is it OK to use ChatGPT to tailor my resume? +
+Yes, as an editor of your real experience, not a source of new experience. Give it rules, such as using only facts already in your resume, and check every line before you send it.
+Can recruiters tell if ChatGPT wrote my resume? +
+Generic, buzzword-heavy text is easy to spot. Editing the draft into your own words, keeping your real numbers and cutting phrases like "spearheaded" makes it read like you.
+Is it safe to paste my resume into ChatGPT? +
+Remove your phone number, email and home address first; they aren't needed for rewriting. If you don't want your chats used to improve the AI, check your data settings.
+What is the best ChatGPT prompt for tailoring a resume? +
+One with rules: use only facts in my resume, keep job titles and dates unchanged, use the job's exact words for skills I have, and list gaps instead of filling them. Then ask it to list anything it added that wasn't in your original.
+Do I need a paid ChatGPT plan to tailor my resume? +
+No. The prompts in this guide only need you to paste text into a chat, so they don't rely on any paid features.
+Ready to tailor your resume? Create your first in under 2 minutes — free, no limits.
+
+---
+
+# How to Find Keywords in a Job Description (and Which Ones Matter)
+URL: https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description
+
+ATS & Keywords
+# How to Find Keywords in a Job Description (and Which Ones Matter)
+November 29, 2026 · 5 min read · By Flower Resume
+Key takeaways
+- Resume keywords are the hard skills, tools, certifications and job titles a posting asks for, in the posting's own spelling.
+- Split the ad into required and nice-to-have, then rank keywords by how often and how early they appear.
+- Compare 3–5 similar postings: words that show up in most of them are the core keywords for that role.
+- Use the keywords you genuinely have in your summary, skills and bullets. Leave out the rest, and never hide keywords in white text.
+Every job ad is a list of search terms in disguise. Recruiters often look for candidates by searching their applicant tracking system (ATS) for skills: in a 2025 Jobscan survey, 76.4% of recruiters said they filter by skill keywords first (see our research roundup).
+If your resume says "data visualisation" and the recruiter searches "Tableau", you don't show up. Finding the right keywords takes about ten minutes once you know where to look. Here's the method, on a real-looking job ad.
+## What counts as a keyword?
+Not every word in a job ad matters equally. In rough order of importance:
+- Hard skills: things you can be tested on, like SQL, bookkeeping, A/B testing or SEO.
+- Tools and software: Excel, Tableau, Salesforce, Figma, Canva.
+- Certifications and licences: CPA, PMP, Google Analytics certification, a driving licence.
+- The job title and its level: "Junior Data Analyst" is a keyword in its own right.
+- Soft skills like "stakeholder communication". They matter, but recruiters rarely search for them, so show them through your bullets instead of listing them.
+## The example job ad
+Here's a fictional posting, already marked up: tools in yellow, skills in green, and the nice-to-haves dashed.
+JOB AD · Junior Data Analyst Lumen Retail (example)
+We're hiring a Junior Data Analyst to help our e-commerce team make better decisions. You'll write SQL queries, build dashboards in Tableau or Power BI, and analyse A/B tests on our website. Requirements: strong SQL and Excel skills, experience with A/B testing or experiments, and clear stakeholder communication. Nice to have: Python, Google Analytics 4 (GA4).
+Tools Skills Nice to have
+## Step 1: Split "required" from "nice to have"
+Most ads have a requirements section and a "nice to have", "preferred" or "bonus" section. Required keywords decide whether you're shortlisted; nice-to-haves break ties. Here, SQL, Excel, A/B testing and stakeholder communication are required. Python and GA4 are bonuses.
+## Step 2: Count repeats and notice what comes first
+Words that appear more than once, or in the first sentences, are the ones the hiring manager thinks about most. SQL appears twice, in both the duties and the requirements, so it's the strongest keyword in this ad. A/B testing also appears twice.
+## Step 3: Copy the exact spelling (and both forms of acronyms)
+A recruiter searching "Power BI" may not find "PowerBI" or "Microsoft BI tools". Match the ad's spelling, capitalisation and spacing.
+For acronyms, write the full term once with the short form in brackets, like Google Analytics 4 (GA4) or search engine optimisation (SEO). That way you match whichever version someone searches for.
+## Step 4: Check 3–5 similar job ads
+One ad can be quirky. Open a few postings for the same title and note which keywords keep coming back. Those are the core keywords for the role, and they belong on your master resume, not just this application. An example tally:
+Keyword | In this ad | In 4 similar ads | Verdict
+SQL | Required, ×2 | 4 of 4 | Core
+Excel | Required | 4 of 4 | Core
+Tableau / Power BI | Duties | 3 of 4 | Core
+A/B testing | Required, ×2 | 2 of 4 | This job
+Python | Nice to have | 3 of 4 | Worth learning
+GA4 | Nice to have | 1 of 4 | Bonus
+A keyword that's "worth learning" is useful for your job search too: if most ads ask for Python and you don't have it, that's your next free course.
+## Step 5: Put them where they count
+Use each keyword you really have in up to three places:
+- Summary: the job title plus your two or three strongest matches.
+- Skills section: tools and hard skills, spelled like the ad, most relevant first.
+- Bullets: the same keywords inside real results, which is what makes them believable.
+Before
+Made reports on sales data for the team.
+With keywords
+Wrote SQL queries and built a weekly Tableau dashboard of store sales used by 4 regional managers.
+For a full worked example of rewriting a resume around one ad, see how to tailor your resume to a job description.
+## How many keywords is enough?
+There's no magic number. Aim to cover every required keyword you genuinely have, and the nice-to-haves you can back up. Repeating a keyword ten times doesn't help; a recruiter reads the result, and stuffed resumes read badly.
+Don't hide keywords in white text. Many ATS show recruiters the plain text of your resume, so hidden words become visible, and it looks like what it is.
+## Shortcuts
+- Ask ChatGPT to list the required skills, tools and nice-to-haves from the ad, using the ad's exact wording. Then check the list against the ad yourself. Our ChatGPT tailoring guide has the prompts.
+- Use Flower Resume: paste the ad and it pulls out the required and nice-to-have keywords, then shows how well your resume covers them (Low, Fair or Strong match) as you edit. Free, including the AI.
+Daisy's rule Bees find flowers by looking for exactly what they want. Recruiters do the same with keywords. Be easy to find.
+## Frequently asked questions
+How many keywords should a resume have? +
+There's no fixed number. Cover every required keyword in the job description that you genuinely have, plus the relevant nice-to-haves, and use each one naturally in your summary, skills section or bullets. Repeating a keyword many times doesn't help.
+Should I use the exact words from the job description? +
+Yes, for skills, tools and job titles you really have. Match the posting's spelling and capitalisation so recruiters find you when they search, but don't copy whole sentences.
+Do soft skills count as resume keywords? +
+They matter, but recruiters rarely search for them. Show soft skills like stakeholder communication through results in your bullets rather than listing them in your skills section.
+Is it OK to hide keywords in white text? +
+No. Many applicant tracking systems show recruiters the plain text of your resume, so hidden words become visible, and it looks like an attempt to game the system.
+How should I write acronyms on my resume? +
+Write the full term once with the acronym in brackets, for example Google Analytics 4 (GA4) or search engine optimisation (SEO), so you match whichever version a recruiter searches for.
+Ready to tailor your resume? Create your first in under 2 minutes — free, no limits.

@@ -36,7 +36,9 @@ Last updated: 2026-11-24. A fuller plain-text version of the site is at https://
 - [How recruiters actually read resumes](https://flower-resume.com/blog/how-recruiters-read-resumes): Ladders eye-tracking (7.4-second first skim), Jobscan ATS data (97.8% of Fortune 500; 76.4% of recruiters filter by skill keywords first), Harvard/Accenture "Hidden Workers", Resume Genius 2026 survey on AI-written resumes
 - [How long should a resume be in 2026?](https://flower-resume.com/blog/how-long-should-a-resume-be): ResumeGo simulation vs Jobscan interview data; U.S. federal two-page limit since 27 Sep 2025; UK CV norms
 - [How to use AI on your resume without sounding like AI](https://flower-resume.com/blog/use-ai-for-resume-without-sounding-like-ai): 2026 hiring-manager survey data and a 7-step workflow
-- [How to tailor your resume to a job description](https://flower-resume.com/blog/how-to-tailor-resume-for-job-description)
+- [How to tailor your resume to a job description](https://flower-resume.com/blog/how-to-tailor-resume-for-job-description): a worked example (job ad highlighted, match table, before/after bullets)
+- [How to tailor your resume with ChatGPT](https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt): five prompts with rules, and the mistakes AI tools make
+- [How to find keywords in a job description](https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description): required vs nice-to-have, acronyms, comparing similar postings
 - [ATS resume tips](https://flower-resume.com/blog/ats-resume-tips)
 - [How to write resume bullet points](https://flower-resume.com/blog/how-to-write-resume-bullet-points)
 - [Career change resume](https://flower-resume.com/blog/career-change-resume)
