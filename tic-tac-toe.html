@@ -19,15 +19,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tic Tac Toe Online: Free X and O Game | Flower Resume</title>
-  <meta name="description" content="Play tic tac toe (X and O) free in your browser. Play the computer on easy, medium or hard, or a friend on the same screen. No sign-up, no download." />
+  <title>Infinite Tic Tac Toe: Free X and O Game | Flower Resume</title>
+  <meta name="description" content="Play infinite tic tac toe free: each player keeps only 3 marks and the oldest one disappears. Play the computer or a friend. No sign-up, no download." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://flower-resume.com/tic-tac-toe" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Flower Resume" />
   <meta property="og:url" content="https://flower-resume.com/tic-tac-toe" />
-  <meta property="og:title" content="Tic Tac Toe Online: Free X and O Game" />
-  <meta property="og:description" content="Play X and O against the computer or a friend. Free, no sign-up, no download." />
+  <meta property="og:title" content="Infinite Tic Tac Toe: Free X and O Game" />
+  <meta property="og:description" content="Only 3 marks each, the oldest disappears. Play the computer or a friend. Free." />
   <meta property="og:image" content="https://flower-resume.com/images/og-home.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -75,11 +75,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Tic Tac Toe (X and O)",
+    "name": "Infinite Tic Tac Toe (X and O)",
     "url": "https://flower-resume.com/tic-tac-toe",
     "applicationCategory": "GameApplication",
     "operatingSystem": "Any (runs in the browser)",
-    "description": "Free tic tac toe (X and O) game in the browser. Play the computer on easy, medium or hard, or a friend on the same screen.",
+    "description": "Free infinite tic tac toe in the browser: each player keeps only 3 marks, and the oldest one disappears when you place a 4th. Play the computer on easy, medium or hard, or a friend on the same screen.",
     "isAccessibleForFree": true,
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "publisher": { "@id": "https://flower-resume.com/#organization" }
@@ -92,28 +92,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "What is infinite tic tac toe?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It is tic tac toe where each player can only have 3 marks on the board. When you place a 4th mark, your oldest one disappears. The board never fills up, so the game keeps going until someone gets three in a row." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can infinite tic tac toe end in a draw?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Because old marks disappear, there is always an empty square to play, so the game only ends when someone wins." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I know which mark will disappear next?",
+        "acceptedAnswer": { "@type": "Answer", "text": "When a player already has 3 marks, their oldest mark is shown faded. It disappears as soon as that player places their next mark." }
+      },
+      {
+        "@type": "Question",
         "name": "Can you beat the computer on Hard?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. On Hard the computer checks every possible move, so it never loses. The best you can do is a draw. Easy and Medium make mistakes on purpose, so you can win on those." }
-      },
-      {
-        "@type": "Question",
-        "name": "Can tic tac toe always end in a draw?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. If both players make the best move every turn, every game ends in a draw. Wins only happen when someone makes a mistake." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the best first move in tic tac toe?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A corner or the centre. Neither guarantees a win against a perfect player, but both give the other player more ways to go wrong than an edge square does." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Hard looks several moves ahead and rarely makes mistakes, so it is very difficult to beat. Easy and Medium make mistakes on purpose." }
       },
       {
         "@type": "Question",
         "name": "Do I need to sign up or download anything?",
         "acceptedAnswer": { "@type": "Answer", "text": "No. The game runs in your browser on phones and computers. There is no sign-up, no download and nothing to pay." }
-      },
-      {
-        "@type": "Question",
-        "name": "Is tic tac toe the same as X and O, or noughts and crosses?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is the same game: two players take turns putting X and O on a 3 by 3 grid, and the first to get three in a row wins. It is called noughts and crosses in the UK and X and O in many other countries." }
       }
     ]
   }
@@ -124,7 +124,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://flower-resume.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Tic Tac Toe", "item": "https://flower-resume.com/tic-tac-toe" }
+      { "@type": "ListItem", "position": 2, "name": "Infinite Tic Tac Toe", "item": "https://flower-resume.com/tic-tac-toe" }
     ]
   }
   </script>
@@ -141,15 +141,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .ttt-cell:focus-visible{outline:3px solid #ca8a04;outline-offset:2px}
     .ttt-cell.x{color:#ca8a04}
     .ttt-cell.o{color:#334155}
-    .ttt-cell.win{background:#fde047;border-color:#eab308}
-    .ttt-cell .mark{animation:ttt-pop .18s ease-out}
+    .ttt-cell.fading .mark{opacity:.28;transition:opacity .25s}
+    .ttt-cell.fading{border-style:dashed}
+    .ttt-cell.win{background:#fde047;border-color:#eab308;border-style:solid}
+    .ttt-cell .mark.new{animation:ttt-pop .18s ease-out}
     @keyframes ttt-pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
-    .ttt-score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;text-align:center}
+    .ttt-score{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:18px;text-align:center}
     .ttt-score div{background:#f8fafc;border-radius:14px;padding:10px 4px}
     .ttt-score b{display:block;font-size:22px;color:#1e293b}
     .ttt-score span{font-size:12px;color:#64748b}
     .ttt-status{margin-top:16px;text-align:center;font-weight:600;color:#1e293b;min-height:28px}
-    @media (prefers-reduced-motion:reduce){.ttt-cell .mark{animation:none}}
+    .ttt-hint{text-align:center;font-size:12px;color:#94a3b8;min-height:18px;margin-top:2px}
+    @media (prefers-reduced-motion:reduce){.ttt-cell .mark.new{animation:none}}
   </style>
 </head>
 <body class="text-slate-800 bg-white">
@@ -193,20 +196,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <!-- Page Hero -->
-  <section class="bg-gradient-to-r from-yellow-50 via-white to-amber-50 border-b border-slate-100 pt-8 sm:pt-10 pb-6 sm:pb-8 px-4 text-center">
+  <section class="bg-gradient-to-r from-yellow-50 via-white to-amber-50 border-b border-slate-100 pt-10 sm:pt-14 pb-8 px-4 text-center">
     <div class="flex items-center justify-center gap-2 text-xs sm:text-sm text-yellow-700 bg-yellow-400/10 rounded-full px-4 sm:px-6 py-1.5 w-fit mx-auto mb-4">
       <span>Free game · No sign-up</span>
     </div>
     <h1 class="text-3xl sm:text-4xl md:text-5xl font-semibold max-w-2xl mx-auto leading-tight">
-      Tic Tac Toe <span class="bg-gradient-to-r from-yellow-600 to-amber-600 bg-clip-text text-transparent">(X and O)</span>
+      Infinite Tic Tac Toe <span class="bg-gradient-to-r from-yellow-600 to-amber-600 bg-clip-text text-transparent">(X and O)</span>
     </h1>
-    <p class="mt-4 text-sm sm:text-base text-slate-500 max-w-md mx-auto">Play the computer or a friend on the same screen. Get three in a row to win.</p>
+    <p class="mt-4 text-sm sm:text-base text-slate-500 max-w-md mx-auto">Each player keeps only 3 marks. Place a 4th and your oldest one disappears. Get three in a row to win.</p>
   </section>
 
   <main class="max-w-3xl mx-auto px-4 sm:px-6">
 
     <!-- Game -->
-    <section class="py-6 sm:py-8" aria-label="Tic tac toe game">
+    <section class="py-8 sm:py-10" aria-label="Tic tac toe game">
       <div class="ttt-wrap">
         <div class="ttt-seg" role="group" aria-label="Opponent">
           <button type="button" data-mode="cpu" aria-pressed="true">vs Computer</button>
@@ -219,6 +222,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <p class="ttt-status" id="ttt-status" aria-live="polite">Your turn. You are X.</p>
+        <p class="ttt-hint" id="ttt-hint"></p>
 
         <div class="ttt-board" id="ttt-board" role="grid" aria-label="Board">
           <button type="button" class="ttt-cell" data-i="0" aria-label="Row 1, column 1, empty"></button>
@@ -234,7 +238,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="ttt-score" aria-label="Score">
           <div><b id="ttt-sx">0</b><span id="ttt-lx">You (X)</span></div>
-          <div><b id="ttt-sd">0</b><span>Draws</span></div>
           <div><b id="ttt-so">0</b><span id="ttt-lo">Computer (O)</span></div>
         </div>
 
@@ -252,19 +255,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <ol class="mt-4 space-y-2 text-slate-600 text-sm sm:text-base list-decimal pl-5">
         <li>Two players take turns. One plays X, the other plays O.</li>
         <li>On your turn, tap an empty square to put your mark there.</li>
-        <li>The first to get three marks in a row (across, down or diagonally) wins.</li>
-        <li>If all nine squares fill up with no three in a row, it's a draw.</li>
+        <li>Each player can only have 3 marks on the board. When you place a 4th, your oldest mark disappears.</li>
+        <li>The mark that will disappear next is shown faded, so you can see it coming.</li>
+        <li>The first to get three in a row (across, down or diagonally) wins. There are no draws.</li>
       </ol>
     </section>
 
     <!-- Tips -->
     <section class="py-8 border-t border-slate-100">
-      <h2 class="text-xl sm:text-2xl font-semibold text-slate-800">Tips to win (or at least not lose)</h2>
+      <h2 class="text-xl sm:text-2xl font-semibold text-slate-800">Tips to win</h2>
       <ul class="mt-4 space-y-2 text-slate-600 text-sm sm:text-base list-disc pl-5">
-        <li><strong class="text-slate-800">Start in a corner or the centre.</strong> They're part of more winning lines than the edge squares.</li>
-        <li><strong class="text-slate-800">Block first.</strong> If the other player has two in a row, stop them before anything else.</li>
-        <li><strong class="text-slate-800">Make a fork.</strong> Set up two lines that each need one more mark. The other player can only block one.</li>
-        <li><strong class="text-slate-800">Know the limit.</strong> With perfect play on both sides, every game is a draw. On Hard, a draw is a good result.</li>
+        <li><strong class="text-slate-800">Watch the faded marks.</strong> A faded mark is about to go. Don't count on it to finish your line, and don't block with it.</li>
+        <li><strong class="text-slate-800">Block first.</strong> If the other player has two in a row and the third square is open, stop them.</li>
+        <li><strong class="text-slate-800">Think one move ahead.</strong> Your next mark removes your oldest one, which can open a square for the other player.</li>
+        <li><strong class="text-slate-800">The centre is busy.</strong> It's part of four winning lines, so it's worth holding on to.</li>
       </ul>
     </section>
 
@@ -272,11 +276,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section class="py-8 border-t border-slate-100">
       <h2 class="text-xl sm:text-2xl font-semibold text-slate-800">Questions</h2>
       <div class="mt-4 space-y-5 text-sm sm:text-base">
-        <div><h3 class="font-semibold text-slate-800">Can you beat the computer on Hard?</h3><p class="mt-1 text-slate-600">No. On Hard the computer checks every possible move, so it never loses. The best you can do is a draw. Easy and Medium make mistakes on purpose, so you can win on those.</p></div>
-        <div><h3 class="font-semibold text-slate-800">Can tic tac toe always end in a draw?</h3><p class="mt-1 text-slate-600">Yes. If both players make the best move every turn, every game ends in a draw. Wins only happen when someone makes a mistake.</p></div>
-        <div><h3 class="font-semibold text-slate-800">What is the best first move?</h3><p class="mt-1 text-slate-600">A corner or the centre. Neither guarantees a win against a perfect player, but both give the other player more ways to go wrong than an edge square does.</p></div>
+        <div><h3 class="font-semibold text-slate-800">What is infinite tic tac toe?</h3><p class="mt-1 text-slate-600">It's tic tac toe where each player can only have 3 marks on the board. When you place a 4th mark, your oldest one disappears. The board never fills up, so the game keeps going until someone gets three in a row.</p></div>
+        <div><h3 class="font-semibold text-slate-800">Can it end in a draw?</h3><p class="mt-1 text-slate-600">No. Because old marks disappear, there is always an empty square to play, so the game only ends when someone wins.</p></div>
+        <div><h3 class="font-semibold text-slate-800">How do I know which mark will disappear next?</h3><p class="mt-1 text-slate-600">When a player already has 3 marks, their oldest one is shown faded. It disappears as soon as that player places their next mark.</p></div>
+        <div><h3 class="font-semibold text-slate-800">Can you beat the computer on Hard?</h3><p class="mt-1 text-slate-600">Hard looks several moves ahead and rarely makes mistakes, so it's very difficult to beat. Easy and Medium make mistakes on purpose.</p></div>
         <div><h3 class="font-semibold text-slate-800">Do I need to sign up or download anything?</h3><p class="mt-1 text-slate-600">No. The game runs in your browser on phones and computers. There is no sign-up, no download and nothing to pay.</p></div>
-        <div><h3 class="font-semibold text-slate-800">Is this the same as noughts and crosses?</h3><p class="mt-1 text-slate-600">Yes. Tic tac toe, X and O, and noughts and crosses are the same game: a 3 by 3 grid, and the first to get three in a row wins.</p></div>
       </div>
     </section>
 
@@ -296,43 +300,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <script>
   (function(){
-    var LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+    var LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]],MAX=3;
     var cells=[].slice.call(document.querySelectorAll('.ttt-cell'));
-    var statusEl=document.getElementById('ttt-status');
+    var statusEl=document.getElementById('ttt-status'),hintEl=document.getElementById('ttt-hint');
     var levelsEl=document.getElementById('ttt-levels');
-    var s={board:Array(9).fill(''),turn:'X',mode:'cpu',level:'medium',over:false,starter:'X',score:{X:0,O:0,D:0},busy:false};
-    function winner(b){for(var k=0;k<LINES.length;k++){var l=LINES[k];if(b[l[0]]&&b[l[0]]===b[l[1]]&&b[l[0]]===b[l[2]])return{p:b[l[0]],line:l};}return b.indexOf('')<0?{p:'D'}:null;}
-    function empty(b){var r=[];b.forEach(function(v,i){if(!v)r.push(i)});return r;}
+    var s={board:Array(9).fill(''),q:{X:[],O:[]},turn:'X',mode:'cpu',level:'medium',over:false,starter:'X',score:{X:0,O:0},busy:false,win:null};
+    function other(p){return p==='X'?'O':'X';}
+    function lineWin(b,p){for(var k=0;k<8;k++){var l=LINES[k];if(b[l[0]]===p&&b[l[1]]===p&&b[l[2]]===p)return l;}return null;}
+    function empty(b){var r=[];for(var i=0;i<9;i++)if(!b[i])r.push(i);return r;}
     function rand(a){return a[Math.floor(Math.random()*a.length)];}
-    function minimax(b,p,depth){var w=winner(b);if(w){if(w.p==='O')return 10-depth;if(w.p==='X')return depth-10;return 0;}
-      var best=p==='O'?-99:99;empty(b).forEach(function(i){b[i]=p;var v=minimax(b,p==='O'?'X':'O',depth+1);b[i]='';best=p==='O'?Math.max(best,v):Math.min(best,v);});return best;}
-    function bestMove(b){var best=-99,moves=[];empty(b).forEach(function(i){b[i]='O';var v=minimax(b,'X',1);b[i]='';if(v>best){best=v;moves=[i]}else if(v===best)moves.push(i);});return rand(moves);}
-    function finishing(b,p){var e=empty(b);for(var k=0;k<e.length;k++){b[e[k]]=p;var w=winner(b);b[e[k]]='';if(w&&w.p===p)return e[k];}return -1;}
-    function cpuMove(){var b=s.board.slice(),e=empty(b);
+    // apply a move to a plain state {b,qx,qo}; returns new state
+    function apply(st,p,i){var b=st.b.slice(),q={X:st.q.X.slice(),O:st.q.O.slice()};if(q[p].length>=MAX){b[q[p].shift()]='';}b[i]=p;q[p].push(i);return{b:b,q:q};}
+    function search(st,p,depth,alpha,beta){ // score from O's point of view
+      var best=p==='O'?-1e9:1e9,moves=empty(st.b);
+      for(var k=0;k<moves.length;k++){var n=apply(st,p,moves[k]),v;
+        if(lineWin(n.b,p))v=p==='O'?(1000-depth):(depth-1000);
+        else if(depth>=DEPTH)v=heur(n.b);
+        else v=search(n,other(p),depth+1,alpha,beta);
+        if(p==='O'){if(v>best)best=v;if(best>alpha)alpha=best;}else{if(v<best)best=v;if(best<beta)beta=best;}
+        if(beta<=alpha)break;}
+      return best;}
+    function heur(b){var sc=0;for(var k=0;k<8;k++){var l=LINES[k],o=0,x=0;for(var j=0;j<3;j++){if(b[l[j]]==='O')o++;else if(b[l[j]]==='X')x++;}if(!x&&o===2)sc+=10;if(!o&&x===2)sc-=10;}return sc;}
+    var DEPTH=7;
+    function cur(){return{b:s.board.slice(),q:{X:s.q.X.slice(),O:s.q.O.slice()}};}
+    function winningMove(st,p){var e=empty(st.b);for(var k=0;k<e.length;k++){if(lineWin(apply(st,p,e[k]).b,p))return e[k];}return -1;}
+    function cpuMove(){var st=cur(),e=empty(st.b);
       if(s.level==='easy')return rand(e);
-      if(s.level==='medium'){var m=finishing(b,'O');if(m>=0)return m;m=finishing(b,'X');if(m>=0&&Math.random()<0.8)return m;if(!b[4]&&Math.random()<0.5)return 4;return rand(e);}
-      return bestMove(b);}
-    function names(){return s.mode==='cpu'?{X:'You',O:'The computer'}:{X:'X',O:'O'};}
-    function render(){cells.forEach(function(c,i){var v=s.board[i];c.className='ttt-cell'+(v?' '+v.toLowerCase():'');c.innerHTML=v?'<span class="mark">'+v+'</span>':'';var r=Math.floor(i/3)+1,col=i%3+1;c.setAttribute('aria-label','Row '+r+', column '+col+', '+(v||'empty'));c.disabled=!!v||s.over||s.busy||(s.mode==='cpu'&&s.turn==='O');});
-      document.getElementById('ttt-sx').textContent=s.score.X;document.getElementById('ttt-so').textContent=s.score.O;document.getElementById('ttt-sd').textContent=s.score.D;
+      var m=winningMove(st,'O');if(m>=0)return m;
+      if(s.level==='medium'){var block=winningMove({b:st.b,q:st.q},'X');if(block>=0&&Math.random()<0.75)return block;if(!st.b[4]&&Math.random()<0.5)return 4;return rand(e);}
+      var best=-1e9,moves=[];e.forEach(function(i){var n=apply(st,'O',i),v=lineWin(n.b,'O')?1000:search(n,'X',1,-1e9,1e9);if(v>best){best=v;moves=[i]}else if(v===best)moves.push(i);});return rand(moves);}
+    function render(){var fade=(!s.over&&s.q[s.turn].length>=MAX)?s.q[s.turn][0]:-1;
+      cells.forEach(function(c,i){var v=s.board[i];c.className='ttt-cell'+(v?' '+v.toLowerCase():'')+(i===fade?' fading':'')+(s.win&&s.win.indexOf(i)>=0?' win':'');var html=v?'<span class="mark'+(i===s.last?' new':'')+'">'+v+'</span>':'';if(c.innerHTML!==html)c.innerHTML=html;var r=Math.floor(i/3)+1,col=i%3+1;c.setAttribute('aria-label','Row '+r+', column '+col+', '+(v?v+(i===fade?' (disappears next)':''):'empty'));c.disabled=!!v||s.over||s.busy||(s.mode==='cpu'&&s.turn==='O');});
+      hintEl.textContent=fade>=0?(s.mode==='cpu'?(s.turn==='X'?'Your faded X disappears when you play.':'The faded O disappears on the computer\'s move.'):'The faded '+s.turn+' disappears on this move.'):'';
+      document.getElementById('ttt-sx').textContent=s.score.X;document.getElementById('ttt-so').textContent=s.score.O;
       document.getElementById('ttt-lx').textContent=s.mode==='cpu'?'You (X)':'Player X';document.getElementById('ttt-lo').textContent=s.mode==='cpu'?'Computer (O)':'Player O';
       levelsEl.style.display=s.mode==='cpu'?'':'none';}
     function status(t){statusEl.textContent=t;}
     function turnText(){if(s.mode==='cpu')return s.turn==='X'?'Your turn. You are X.':'Computer is thinking…';return 'Player '+s.turn+"'s turn.";}
-    function check(){var w=winner(s.board);if(!w)return false;s.over=true;
-      if(w.p==='D'){s.score.D++;status("It's a draw.");}
-      else{s.score[w.p]++;w.line.forEach(function(i){cells[i].classList.add('win')});
-        status(s.mode==='cpu'?(w.p==='X'?'You win! 🌻':'The computer wins.'):'Player '+w.p+' wins! 🌻');}
-      render();if(w.p!=='D')w.line.forEach(function(i){cells[i].classList.add('win')});return true;}
-    function play(i){if(s.board[i]||s.over)return;s.board[i]=s.turn;s.turn=s.turn==='X'?'O':'X';render();if(check())return;status(turnText());if(s.mode==='cpu'&&s.turn==='O')cpuTurn();}
-    function cpuTurn(){s.busy=true;render();setTimeout(function(){s.busy=false;play(cpuMove());render();},420);}
-    function newGame(swap){if(swap!==false)s.starter=s.starter==='X'?'O':'X';s.board=Array(9).fill('');s.over=false;s.turn=s.starter;render();
+    function play(i){if(s.board[i]||s.over)return;var p=s.turn,n=apply(cur(),p,i);s.board=n.b;s.q=n.q;s.last=i;var w=lineWin(s.board,p);
+      if(w){s.over=true;s.win=w;s.score[p]++;status(s.mode==='cpu'?(p==='X'?'You win! 🌻':'The computer wins.'):'Player '+p+' wins! 🌻');render();return;}
+      s.turn=other(p);render();status(turnText());if(s.mode==='cpu'&&s.turn==='O')cpuTurn();}
+    function cpuTurn(){s.busy=true;render();setTimeout(function(){s.busy=false;play(cpuMove());},450);}
+    function newGame(swap){if(swap!==false)s.starter=other(s.starter);s.board=Array(9).fill('');s.q={X:[],O:[]};s.over=false;s.win=null;s.last=-1;s.turn=s.starter;render();
       status(s.mode==='cpu'&&s.turn==='O'?'Computer goes first.':turnText());if(s.mode==='cpu'&&s.turn==='O')cpuTurn();}
-    cells.forEach(function(c){c.addEventListener('click',function(){if(s.mode==='cpu'&&s.turn==='O')return;play(+c.dataset.i);});});
-    document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){s.mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});s.score={X:0,O:0,D:0};s.starter='X';newGame(false);});});
-    document.querySelectorAll('[data-level]').forEach(function(b){b.addEventListener('click',function(){s.level=b.dataset.level;document.querySelectorAll('[data-level]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});s.score={X:0,O:0,D:0};s.starter='X';newGame(false);});});
+    cells.forEach(function(c){c.addEventListener('click',function(){if(s.busy||(s.mode==='cpu'&&s.turn==='O'))return;play(+c.dataset.i);});});
+    document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){s.mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});s.score={X:0,O:0};s.starter='X';newGame(false);});});
+    document.querySelectorAll('[data-level]').forEach(function(b){b.addEventListener('click',function(){s.level=b.dataset.level;document.querySelectorAll('[data-level]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});s.score={X:0,O:0};s.starter='X';newGame(false);});});
     document.getElementById('ttt-new').addEventListener('click',function(){newGame(true)});
-    document.getElementById('ttt-reset').addEventListener('click',function(){s.score={X:0,O:0,D:0};render();});
+    document.getElementById('ttt-reset').addEventListener('click',function(){s.score={X:0,O:0};render();});
     render();
     window.__ttt=s;
   })();

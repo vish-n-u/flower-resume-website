@@ -30,7 +30,7 @@ Last updated: 2026-11-24. A fuller plain-text version of the site is at https://
 - [About](https://flower-resume.com/about)
 - [Best free resume builders 2026](https://flower-resume.com/best-free-resume-builder)
 - [All comparisons](https://flower-resume.com/compare/)
-- [Tic Tac Toe (X and O)](https://flower-resume.com/tic-tac-toe): free browser game, play the computer (easy, medium, hard) or a friend
+- [Infinite Tic Tac Toe (X and O)](https://flower-resume.com/tic-tac-toe): free browser game where each player keeps only 3 marks and the oldest disappears; play the computer (easy, medium, hard) or a friend
 
 ## Research and guides (sourced)
 
