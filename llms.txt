@@ -27,6 +27,7 @@ Last updated: 2026-11-24. A fuller plain-text version of the site is at https://
 
 - [Home](https://flower-resume.com/): what the product does, how it works, FAQ
 - [Pricing](https://flower-resume.com/pricing): free, no paid tier
+- [AI Resume Tailor](https://flower-resume.com/resume-tailor): how the free tailoring tool works (paste a job description, keyword match Low/Fair/Strong, Auto-fit asks before adding a keyword, PDF with no watermark) and what it won't do
 - [About](https://flower-resume.com/about)
 - [Best free resume builders 2026](https://flower-resume.com/best-free-resume-builder)
 - [All comparisons](https://flower-resume.com/compare/)
