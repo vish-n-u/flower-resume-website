@@ -968,7 +968,7 @@ URL: https://flower-resume.com/blog/ats-resume-tips
 
 ATS Optimization
 # ATS Resume Tips: How to Beat the Bots and Get Your Resume Seen (2026)
-May 20, 2026 · Updated Nov 24, 2026 · 10 min read · By Flower Resume
+May 20, 2026 · Updated Nov 24, 2026 · 10 min read · By Vishnu Nair
 Key takeaways
 - An ATS stores applications in a searchable database. Recruiters filter it, most often by skill keywords (76.4% filter by skills first, per a 2025 Jobscan survey).
 - Use one column, standard section headings and a standard font. Avoid tables, text boxes, graphics, and contact details in headers or footers.
@@ -1299,7 +1299,7 @@ URL: https://flower-resume.com/blog/how-to-tailor-resume-for-job-description
 
 Resume Strategy
 # How to Tailor Your Resume to a Job Description (With a Real Example)
-Updated Nov 28, 2026 · 8 min read · By Flower Resume
+Updated Nov 28, 2026 · 8 min read · By Vishnu Nair
 Key takeaways
 - Tailoring means pointing at experience you already have, in the job's own words. It never means inventing anything.
 - In Huntr's analysis of 1.7 million applications, tailored resumes turned into interviews 1.6x to 2x as often as resumes sent unchanged.
@@ -1923,7 +1923,7 @@ URL: https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description
 
 ATS & Keywords
 # How to Find Keywords in a Job Description (and Which Ones Matter)
-November 29, 2026 · 5 min read · By Flower Resume
+November 29, 2026 · 5 min read · By Vishnu Nair
 Key takeaways
 - Resume keywords are the hard skills, tools, certifications and job titles a posting asks for, in the posting's own spelling.
 - Split the ad into required and nice-to-have, then rank keywords by how often and how early they appear.
