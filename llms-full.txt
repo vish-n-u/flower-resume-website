@@ -915,6 +915,10 @@ URL: https://flower-resume.com/blog/
 Blog
 # Resume Tips That Actually Work
 No fluff. Just practical advice to help you write better resumes and land more interviews.
+🎓
+## Resume for Freshers: Format, Example and Tips (2026)
+The one-page format, what to put in each section, a full example, and objective lines for B.Tech, B.Com, BBA, B.Sc and MBA.
+December 2026 · 8 min read Read →
 💬
 ## ChatGPT Resume Prompts: 5 Prompts to Tailor Your Resume (and What to Avoid)
 Five prompts that make ChatGPT a fast, honest tailoring assistant, and how to catch the things it makes up.
@@ -2041,3 +2045,103 @@ How is this different from tailoring with ChatGPT? +
 ChatGPT can do the rewriting if you give it good rules, but you copy and paste each time, check its additions yourself and format the result. Flower Resume keeps your experience saved, shows the keyword match, and gives you a formatted PDF. Both use AI, so both need a careful read.
 ## Got a job ad open in another tab?
 Paste it in and see your keyword match.
+
+---
+
+# Resume for Freshers: Format, Example & Tips (2026) | Flower Resume
+URL: https://flower-resume.com/blog/resume-for-freshers
+
+Freshers
+# Resume for Freshers: Format, Example and Tips (2026)
+December 9, 2026 · 8 min read · By Vishnu Nair
+The short answer
+A good resume for freshers is one page, in a simple single-column layout, saved as a PDF. Put the sections in this order: contact details, career objective, education, skills, projects, internships or training, certifications, achievements and activities. Put most of your effort into the skills and projects sections, because that's where a fresher shows what they can actually do.
+If you're applying for your first job, you don't have work experience to fill the page, and that's normal. Anyone hiring freshers expects it. What they look for is proof you can learn and apply what you've learned: projects you built, internships, training, and the skills a job asks for.
+That matches what Indian employers report. TeamLease EdTech's Career Outlook report for the first half of 2026 describes fresher hiring moving away from degree and resume filters towards skills and proof of work, with portfolios and practical exposure gaining importance. Your projects section matters more than you might think.
+## The best resume format for freshers
+- One page. Without work experience, a second page is usually padding.
+- Single column, clear headings. Many companies use applicant tracking software to read resumes. Simple layouts are the safest choice; skip tables, text boxes and skill bars.
+- Newest first inside each section. Your degree before your 12th, your latest project before older ones.
+- A readable font at 10–12 pt, with enough white space that it doesn't look crammed.
+- PDF, unless the job asks for Word. Name it clearly: Firstname-Lastname-Resume.pdf.
+## What to put in each section
+### 1. Contact details
+Full name, phone number, a professional email address, your city, and your LinkedIn profile. Add GitHub or a portfolio link if you have one. Your full home address isn't needed.
+### 2. Career objective (2–3 lines)
+Say what role you want and the two or three strongest things you bring to it. Change it for each job. "Seeking a challenging position in a reputed organisation" says nothing about you; examples for different degrees are further down.
+### 3. Education
+Degree, college, university, year of passing, and your CGPA or percentage. Add 12th and 10th with board, year and marks; many campus drives and application forms ask for them. List relevant coursework only if it matches the job.
+### 4. Skills
+Group them: technical skills (tools, languages, software), and two or three soft skills you can back up with an example elsewhere on the page. Only list what you could answer questions about in an interview. Use the job ad's own words for skills you really have.
+### 5. Projects
+This is the fresher's work experience. For each project: a name, the tools you used, what you built, and a result. Your final-year project, a mini project, a hackathon entry or something you built on your own all count.
+Weak: Made a website for college.
+Better: Built an event-registration site for our college fest (HTML, CSS, JavaScript, Firebase); handled sign-ups for 3 events and replaced the paper forms.
+Only use numbers you actually know. More on writing these in how to write resume bullet points.
+### 6. Internships and training
+Company, role, dates, and two or three bullet points on what you did. Industrial training, summer internships, virtual internships and NSS or NCC roles with real responsibility all belong here.
+### 7. Certifications
+Only ones relevant to the job, with the issuer and year. Three relevant certificates beat ten unrelated ones.
+### 8. Achievements and activities
+Competition results, scholarships, leadership in clubs or fests, volunteering. One line each. Hobbies only if they say something useful about you for this job.
+## Fresher resume example
+Here's how it fits together for a computer science graduate applying for a junior data analyst role. The person and details are made up, to show the layout.
+Ananya Rao
+Bengaluru · +91 98XXX XXXXX · ananya.rao@email.com · linkedin.com/in/ananyarao · github.com/ananyarao
+CAREER OBJECTIVE
+Computer science graduate looking for a junior data analyst role. Comfortable with SQL, Python and Power BI from two data projects and a 2-month analytics internship.
+EDUCATION
+B.Tech, Computer Science · ABC Institute of Technology, VTU · 2022–2026 · CGPA 8.1
+Class 12, CBSE · 2022 · 88%  |  Class 10, CBSE · 2020 · 91%
+SKILLS
+Technical: SQL, Python (pandas), Excel (pivot tables, VLOOKUP), Power BI, Git
+Other: presenting findings to non-technical teams, working to deadlines
+PROJECTS
+Canteen sales dashboard · Python, Power BI
+- Cleaned 6 months of the college canteen's billing data and built a dashboard of daily sales by item.
+- Showed that two lunch items ran out most days; the canteen started preparing more of them.
+Placement data analysis (final-year project) · SQL, Excel
+- Analysed 4 years of department placement records to compare offers by branch and skill.
+INTERNSHIP
+Data Analytics Intern · XYZ Retail Pvt Ltd · May–Jun 2025
+- Wrote SQL queries for weekly store reports and moved two reports from manual Excel to Power BI.
+CERTIFICATIONS
+Google Data Analytics Certificate (2025)
+ACHIEVEMENTS AND ACTIVITIES
+Runner-up, inter-college data hackathon (2025) · Organising team, college tech fest (2024)
+Example only: the person, college, company and marks are invented.
+## Career objective examples for freshers
+Swap in your own degree, skills and the role you're applying for.
+- B.Tech / BE: Mechanical engineering graduate seeking a graduate engineer trainee role. Hands-on with AutoCAD and SolidWorks from a final-year project on a low-cost seed drill and a 6-week plant internship.
+- B.Com: B.Com graduate looking for an accounts executive role. Trained in Tally Prime and GST filing, with an internship at a CA firm handling invoice entry and reconciliation.
+- BBA: BBA graduate seeking a sales or business development role. Led sponsorship for our college fest and completed a summer internship in retail marketing.
+- B.Sc: B.Sc Chemistry graduate looking for a QC chemist trainee role. Lab experience with titration, HPLC basics and maintaining lab records.
+- MBA: MBA (Marketing) graduate seeking a digital marketing executive role. Ran Instagram campaigns for a local business during my internship and hold a Google Ads certification.
+## Photo, personal details and declaration: do you need them?
+Advice differs here, because older Indian "biodata" formats included all three. For most private-sector jobs today:
+- Photo: leave it off unless the job ad asks for one. Naukri's guide for freshers gives the same advice.
+- Date of birth, gender, marital status, father's name, religion: not needed to judge whether you can do the job, and they take space from your projects. Add them only if the employer or form asks.
+- Declaration ("I hereby declare that the information above is true…"): optional. It's still common and sometimes expected for government jobs and some campus forms, so follow their format when you apply to those.
+If a company or college gives you a resume format, use theirs.
+## Common fresher resume mistakes
+- A generic objective copied from a template.
+- Listing every skill you've heard of. If you can't answer a question on it, take it off.
+- Projects with no detail. Say what you built, with what, and what happened.
+- Fancy templates with columns, icons and skill bars that software can't read.
+- An unprofessional email address, or a file called resume_final_new(2).pdf.
+- Sending the same resume to every job.
+## Tailor it for each job
+A data analyst opening and a business analyst opening want different things first. Read each job ad, put the skills it asks for (that you really have) in its own words near the top, and lead with the project that fits best. Here's how to tailor a resume step by step.
+Flower Resume has a "no work experience" option for freshers: add your education, projects and skills once, paste a job description, and get a resume tailored to it from your own details, with your keyword match shown. It's free, including the AI (with an hourly fair-use limit), and the PDF has no watermark. Read it through before you send it.
+## Frequently asked questions
+Is a one-page resume enough for a fresher? +
+Yes. Without work experience, one page is enough for your education, skills, projects and internships. A second page usually means repeating things or adding padding.
+Should I include my 10th and 12th marks? +
+Usually yes, with board, year and percentage, below your degree. Many campus drives and application forms ask for them. Your degree and CGPA go first.
+Should I put a photo on my fresher resume? +
+Not unless the job ad asks for one. For most private-sector jobs a photo isn't needed, and the space is better used for projects and skills.
+Should I send my resume as a PDF or Word file? +
+PDF, unless the job asks for Word. A PDF keeps your layout the same on every screen. Name it clearly, like Firstname-Lastname-Resume.pdf.
+What if I have no projects or internships? +
+Use what you have: final-year or mini projects, course assignments where you built something, hackathons, volunteering, or a small project you make now with a free course. One real project described well is better than a long list of skills.
+Ready to tailor your resume? Create your first in under 2 minutes — free, no limits.
