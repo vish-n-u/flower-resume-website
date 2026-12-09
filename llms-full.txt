@@ -924,7 +924,7 @@ December 2026 · 8 min read Read →
 Five prompts that make ChatGPT a fast, honest tailoring assistant, and how to catch the things it makes up.
 November 2026 · 5 min read Read →
 🔎
-## How to Find Keywords in a Job Description (and Which Ones Matter)
+## Resume Keywords: How to Find the Right Ones in Any Job Description
 A ten-minute method to pull the right keywords out of any job ad, rank them, and use them without stuffing.
 November 2026 · 5 min read Read →
 🔍
@@ -1922,12 +1922,12 @@ Ready to tailor your resume? Create your first in under 2 minutes — free, no l
 
 ---
 
-# How to Find Keywords in a Job Description (and Which Ones Matter)
+# Resume Keywords: How to Find the Right Ones for Any Job (2026)
 URL: https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description
 
 ATS & Keywords
-# How to Find Keywords in a Job Description (and Which Ones Matter)
-November 29, 2026 · 5 min read · By Vishnu Nair
+# Resume Keywords: How to Find the Right Ones in Any Job Description
+Updated December 9, 2026 · 7 min read · By Vishnu Nair
 Key takeaways
 - Resume keywords are the hard skills, tools, certifications and job titles a posting asks for, in the posting's own spelling.
 - Split the ad into required and nice-to-have, then rank keywords by how often and how early they appear.
@@ -1942,6 +1942,18 @@ Not every word in a job ad matters equally. In rough order of importance:
 - Certifications and licences: CPA, PMP, Google Analytics certification, a driving licence.
 - The job title and its level: "Junior Data Analyst" is a keyword in its own right. In Jobscan's data, resumes whose title matched the job listing got interviews 10.6 times as often (Jobscan).
 - Soft skills like "stakeholder communication". They matter, but they aren't what recruiters usually filter by: in a 2025 survey of 1,013 HR professionals, the most common ATS filters were experience level (73%), hard skills (64.9%) and previous job titles (59.2%) (Jobseeker). So show soft skills through your bullets instead of listing them.
+## Keywords to put on your resume: examples by role
+These are common keywords for popular roles, to give you a starting point. They aren't a checklist: the right keywords are the ones in the job ad you're applying to, and only the ones you really have.
+Role | Hard skills and tools | Certifications | Job title variants
+Data analyst | SQL, Excel, Python, Tableau or Power BI, data cleaning, dashboards, A/B testing | Google Data Analytics, Microsoft Power BI Data Analyst | Data Analyst, Business Analyst, Reporting Analyst
+Software developer | Java, Python or JavaScript, React, REST APIs, Git, SQL, unit testing, AWS | AWS Certified Developer, Azure Fundamentals | Software Engineer, Developer, Full Stack Developer
+Digital marketing | SEO, Google Ads, Meta Ads, Google Analytics 4 (GA4), content marketing, email marketing | Google Ads certification, HubSpot Inbound | Digital Marketing Executive, Marketing Specialist
+Sales | lead generation, CRM (Salesforce or HubSpot), cold calling, pipeline management, negotiation, quota | — | Sales Executive, Business Development Executive, Account Executive
+Customer service | customer support, ticketing (Zendesk or Freshdesk), live chat, complaint resolution, SLAs | — | Customer Support Executive, Customer Service Representative
+Accounting and finance | Tally, GST, accounts payable and receivable, reconciliation, financial reporting, MS Excel | CA, CPA, ACCA | Accountant, Accounts Executive, Finance Analyst
+Project management | project planning, Agile, Scrum, Jira, stakeholder management, risk management, budgeting | PMP, CSM, PRINCE2 | Project Manager, Project Coordinator, Scrum Master
+HR and recruiting | recruitment, onboarding, HRIS, payroll, employee engagement, sourcing on LinkedIn | SHRM-CP, CIPD | HR Executive, Recruiter, Talent Acquisition Specialist
+Notice what's missing: words like "hard-working", "team player" and "go-getter". They describe almost everyone, so they don't help a recruiter find you. Show those qualities in your bullet points instead.
 ## The example job ad
 Here's a fictional posting, already marked up: tools in yellow, skills in green, and the nice-to-haves dashed.
 JOB AD · Junior Data Analyst Lumen Retail (example)
@@ -1982,6 +1994,8 @@ Don't hide keywords in white text. When an ATS reads your resume it strips the f
 - Use Flower Resume: paste the ad and it pulls out the required and nice-to-have keywords, then shows how well your resume covers them (Low, Fair or Strong match) as you edit. Free, including the AI.
 Daisy's rule Bees find flowers by looking for exactly what they want. Recruiters do the same with keywords. Be easy to find.
 ## Frequently asked questions
+What keywords should I put on my resume? +
+The hard skills, tools, certifications and job title from the job ad you're applying to, in the ad's own spelling, and only the ones you really have. Common examples are SQL and Power BI for data roles, SEO and Google Ads for marketing, or Tally and GST for accounting.
 How many keywords should a resume have? +
 There's no fixed number. Cover every required keyword in the job description that you genuinely have, plus the relevant nice-to-haves, and use each one naturally in your summary, skills section or bullets. Repeating a keyword many times doesn't help.
 Should I use the exact words from the job description? +

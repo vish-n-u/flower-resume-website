@@ -41,7 +41,7 @@ Last updated: 2026-11-24. A fuller plain-text version of the site is at https://
 - [How to use AI on your resume without sounding like AI](https://flower-resume.com/blog/use-ai-for-resume-without-sounding-like-ai): 2026 hiring-manager survey data and a 7-step workflow
 - [How to tailor your resume to a job description](https://flower-resume.com/blog/how-to-tailor-resume-for-job-description): a worked example (job ad highlighted, match table, before/after bullets)
 - [ChatGPT resume prompts](https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt): five prompts with rules for tailoring a resume, a starter prompt if you have no resume, whether ChatGPT can make a resume, and what employers say about AI-written resumes
-- [How to find keywords in a job description](https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description): required vs nice-to-have, acronyms, comparing similar postings
+- [Resume keywords](https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description): how to find the right keywords in a job description (required vs nice-to-have, acronyms, comparing similar postings), example keywords to put on a resume by role, where to use them
 - [ATS resume tips](https://flower-resume.com/blog/ats-resume-tips)
 - [How to write resume bullet points](https://flower-resume.com/blog/how-to-write-resume-bullet-points)
 - [Career change resume](https://flower-resume.com/blog/career-change-resume)
