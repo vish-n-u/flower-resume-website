@@ -182,6 +182,9 @@ Absolutely. Flower Resume uses clean, structured formatting that ATS systems par
 Do I need to re-enter my details for each resume? +
 No. Enter your profile once. Every new tailored resume just needs the new job description — that's the only extra step, every time.
 Stop sending generic resumes. Paste the job description, let AI create your perfect resume — free and unlimited.
+X O X O O X
+Waiting to hear back? Take a break.
+Play Infinite Tic Tac Toe: 3 marks each, and your oldest one disappears. Free, no sign-up.
 
 ---
 
@@ -913,7 +916,7 @@ Blog
 # Resume Tips That Actually Work
 No fluff. Just practical advice to help you write better resumes and land more interviews.
 💬
-## How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
+## ChatGPT Resume Prompts: 5 Prompts to Tailor Your Resume (and What to Avoid)
 Five prompts that make ChatGPT a fast, honest tailoring assistant, and how to catch the things it makes up.
 November 2026 · 5 min read Read →
 🔎
@@ -1786,12 +1789,12 @@ Start applying smarter today. Tailored resumes in under 2 minutes, completely fr
 
 ---
 
-# How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
+# ChatGPT Resume Prompts: 5 That Tailor Your Resume Honestly
 URL: https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt
 
 AI & Resumes
-# How to Tailor Your Resume With ChatGPT (Prompts That Work, and What to Avoid)
-November 29, 2026 · 7 min read · By Flower Resume
+# ChatGPT Resume Prompts: 5 Prompts to Tailor Your Resume (and What to Avoid)
+Updated December 9, 2026 · 9 min read · By Flower Resume
 What we checked and what we didn't: see how we checked this guide.
 Key takeaways
 - ChatGPT is good at rewording, but it can't know what's true about your career. You supply the facts; it supplies the speed.
@@ -1805,6 +1808,20 @@ Key takeaways
 - Make it confess
 ChatGPT doesn't know your career. Ask it to "tailor my resume to this job" with no instructions, and it can fill gaps with things that sound good but aren't true: a bigger role than you had, a percentage nobody measured, a tool you've never used.
 That's not a reason to avoid it. It's a reason to give it rules. Below are five prompts that keep it honest, and the mistakes to catch before a recruiter does. They're written for ChatGPT; other AI chat tools should handle them similarly, but we haven't tested each one.
+## Can ChatGPT make a resume?
+Partly. ChatGPT can write the words of a resume: a summary, bullet points, a skills list. It can't know what you've actually done unless you tell it, and what it gives you is text in a chat, not a finished, formatted file you can send. You still have to check every line and put it into a proper layout.
+The free plan is enough for everything on this page. If you're starting from nothing, use this prompt first to get a rough draft, then tailor it with the five prompts below.
+No resume yet? Starter prompt
+Turn my notes below into a first-draft resume with these sections: Summary, Experience, Education, Skills.
+
+Rules:
+- Use only what I've written. Don't add employers, dates, numbers, tools or results.
+- Where something important is missing (like dates or results), write [ADD] instead of guessing.
+- Plain language, one page, bullet points under 25 words.
+
+MY NOTES (jobs, dates, what I did, education, skills):
+[paste here]
+Fill in every [ADD] yourself. If you're a student or have no work experience, put projects, internships and coursework in your notes; they count.
 ## Before you start
 - Have a master resume. One long document with every job, project and result you could ever use. ChatGPT can only pick from what you give it.
 - Remove personal details. Take out your phone number, email and home address before pasting. They aren't needed to rewrite bullets.
@@ -1865,6 +1882,10 @@ Tools you never used | Skills from the ad showing up in your bullets | Run Promp
 Copied sentences | Whole phrases lifted from the job ad | Keep the keyword, rewrite the sentence
 Every bullet sounds the same | Same shape, same verbs, same length | Rewrite two or three in your own words
 For more on keeping AI-written text sounding like you, read how to use AI without sounding like AI.
+## Can employers tell if you used ChatGPT?
+Many say they can. In Resume Genius's 2026 survey of 1,000 US hiring managers, 80% said they can often tell when a resume was written by AI. The giveaways they named most were unnatural phrasing or tone (51%), repetitive or generic language (44%), and vague or inflated descriptions.
+Saying you can tell isn't the same as proving it. OpenAI withdrew its own AI-text detector in 2023 because it wasn't accurate enough. The signs hiring managers describe are generic, vague writing, and that hurts you whoever wrote it.
+Some will hold it against you: in a May 2025 TopResume survey of 600 US hiring managers, about 1 in 5 said they would reject a candidate with an AI-generated resume or cover letter. So use ChatGPT for structure and wording, then make it yours: real numbers, your own phrasing, nothing you couldn't explain in an interview.
 ## Put it back into a proper resume
 ChatGPT gives you text, not a formatted resume. Paste the result into a simple, single-column layout (generally the safest choice for applicant tracking systems), check the formatting, and export a PDF with a clear file name like Firstname-Lastname-Resume.pdf.
 ## ChatGPT or a dedicated tool?
@@ -1874,6 +1895,7 @@ It's free, including the AI (an hourly fair-use limit prevents abuse). It uses A
 ## How we checked this guide
 We'd rather tell you what we know and what we don't than oversell. Here's where each part of this guide comes from:
 - Checked ChatGPT's training setting. The steps (Settings → Data controls → "Improve the model for everyone", and Temporary Chat) come from OpenAI's help pages, checked 29 November 2026. Settings menus change, so look for those names if the layout moves.
+- Checked What employers say about AI resumes. The figures come from Resume Genius's 2026 Hiring Insights Report (1,000 US hiring managers) and TopResume's May 2025 survey (600 US hiring managers), both linked above. These are what hiring managers say, not tests of whether they can actually tell. Checked 9 December 2026.
 - Example The "no rules" rewrite. We wrote it to show the kind of change to look for. It isn't a saved ChatGPT output, and we don't claim ChatGPT does this every time.
 - Not tested Other AI chat tools. The prompts are written for ChatGPT. Other tools should handle them similarly, but we haven't tested each one.
 - Not a guarantee Prompt 5. Asking the AI to list what it added is a useful second check, but we haven't measured how much it catches. An AI can miss things it added itself, so read the result yourself.
@@ -1883,7 +1905,9 @@ Spotted something out of date? Tell us and we'll fix it.
 Is it OK to use ChatGPT to tailor my resume? +
 Yes, as an editor of your real experience, not a source of new experience. Give it rules, such as using only facts already in your resume, and check every line before you send it.
 Can recruiters tell if ChatGPT wrote my resume? +
-There's no reliable way to tell who or what wrote a resume. But generic, buzzword-heavy lines read as generic either way, so edit the draft into your own words and keep your real numbers.
+Many say they can: 80% of US hiring managers in a 2026 Resume Genius survey said they can often tell, mostly from unnatural phrasing and generic language. There's no reliable detector, but generic lines hurt you either way, so edit the draft into your own words and keep your real numbers.
+Can ChatGPT make a resume? +
+It can write the text of a resume from notes you give it, but it only knows what you tell it and it doesn't produce a formatted file. Tell it to use only your facts and mark missing details instead of guessing, then check every line and put it into a clean layout.
 Is it safe to paste my resume into ChatGPT? +
 Remove your phone number, email and home address first; they aren't needed for rewriting. If you don't want your chats used for training, turn off "Improve the model for everyone" in Settings → Data controls, or use a Temporary Chat.
 What is the best ChatGPT prompt for tailoring a resume? +
