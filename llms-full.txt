@@ -912,57 +912,31 @@ Skip the subscription. Everything Zety charges for — Flower Resume gives you f
 # Resume Tips & Career Advice — Flower Resume Blog
 URL: https://flower-resume.com/blog/
 
-Blog
-# Resume Tips That Actually Work
-No fluff. Just practical advice to help you write better resumes and land more interviews.
-🎓
+# The Flower Resume blog
+Practical advice on resumes and job hunting. Every statistic links to its source, and examples are marked as examples. Written by Vishnu Nair, who builds Flower Resume.
+## Latest
+Freshers
 ## Resume for Freshers: Format, Example and Tips (2026)
 The one-page format, what to put in each section, a full example, and objective lines for B.Tech, B.Com, BBA, B.Sc and MBA.
-December 2026 · 8 min read Read →
-💬
+Vishnu Nair · December 2026 · 8 min read
+AI & Resumes
 ## ChatGPT Resume Prompts: 5 Prompts to Tailor Your Resume (and What to Avoid)
-Five prompts that make ChatGPT a fast, honest tailoring assistant, and how to catch the things it makes up.
-November 2026 · 5 min read Read →
-🔎
+Five prompts that tailor your resume with ChatGPT without made-up claims, a starter prompt if you have no resume, and what employers notice.
+November 2026 · 9 min read
+ATS & Keywords
 ## Resume Keywords: How to Find the Right Ones in Any Job Description
-A ten-minute method to pull the right keywords out of any job ad, rank them, and use them without stuffing.
-November 2026 · 5 min read Read →
-🔍
-## How Recruiters Actually Read Your Resume: What the Research Says
-The 7.4-second skim, how ATS filtering really works, title matching, and AI-written resumes, from the studies themselves.
-November 2026 · 11 min read Read →
-📏
-## How Long Should a Resume Be in 2026?
-Recruiters say they prefer two pages. Real interview data says shorter wins early on. Here's how to decide.
-November 2026 · 9 min read Read →
-🤝
-## How to Use AI on Your Resume Without Sounding Like AI
-80% of hiring managers say they can spot AI-written resumes. A 7-step workflow to keep AI's speed without the sameness.
-November 2026 · 9 min read Read →
-📋
-## How to Tailor Your Resume to a Job Description (With a Real Example)
-One real job ad, one real resume, tailored line by line: what to highlight, what to change, and what never to invent.
-Updated November 2026 · 8 min read Read →
-🤖
-## ATS Resume Tips: How to Beat the Bots and Get Your Resume Seen
-Recruiters search ATS databases by keyword before they read anything. Here's how to get past every filter.
-May 2026 · 10 min read Read →
-📝
-## How to Write Resume Bullet Points That Get You Interviews
-The simple formula for writing achievement-driven bullets that make recruiters stop scrolling.
-July 2026 · 9 min read Read →
-💼
-## The 1-Hour Weekly Job Search System That Gets Results
-This systematic approach gets you more responses with less effort.
-July 2026 · 8 min read Read →
-🔄
-## How to Write a Resume When Switching Careers
-How to position your transferable skills and make career changers irresistible on paper.
-July 2026 · 10 min read Read →
-🎓
-## How to Write a Resume With No Experience (2026 Guide)
-New grads and career starters: how to build a compelling resume from scratch.
-July 2026 · 9 min read Read →
+How to find the right keywords in any job ad, example keywords by role, and where to use them without stuffing.
+November 2026 · 7 min read
+## All articles
+- Research How Recruiters Actually Read Your Resume: What the Research Says The 7.4-second skim, how ATS filtering really works, title matching, and AI-written resumes, from the studies themselves. November 2026 · 11 min read
+- Resume Writing How Long Should a Resume Be in 2026? Recruiters say they prefer two pages. Real interview data says shorter wins early on. Here's how to decide. November 2026 · 9 min read
+- AI & Job Search How to Use AI on Your Resume Without Sounding Like AI 80% of hiring managers say they can spot AI-written resumes. A 7-step workflow to keep AI's speed without the sameness. November 2026 · 9 min read
+- Resume Strategy How to Tailor Your Resume to a Job Description (With a Real Example) One real job ad, one real resume, tailored line by line: what to highlight, what to change, and what never to invent. Updated November 2026 · 8 min read
+- ATS Optimization ATS Resume Tips: How to Beat the Bots and Get Your Resume Seen Recruiters search ATS databases by keyword before they read anything. Here's how to get past every filter. May 2026 · 10 min read
+- Resume Writing How to Write Resume Bullet Points That Get You Interviews The simple formula for writing achievement-driven bullets that make recruiters stop scrolling. July 2026 · 9 min read
+- Job Search The 1-Hour Weekly Job Search System That Gets Results This systematic approach gets you more responses with less effort. July 2026 · 8 min read
+- Career Change How to Write a Resume When Switching Careers How to position your transferable skills and make career changers irresistible on paper. July 2026 · 10 min read
+- Entry Level How to Write a Resume With No Experience (2026 Guide) New grads and career starters: how to build a compelling resume from scratch. July 2026 · 9 min read
 Put these tips into practice. Create your first tailored resume in under 2 minutes.
 
 ---
@@ -1798,7 +1772,7 @@ URL: https://flower-resume.com/blog/how-to-tailor-resume-with-chatgpt
 
 AI & Resumes
 # ChatGPT Resume Prompts: 5 Prompts to Tailor Your Resume (and What to Avoid)
-Updated December 9, 2026 · 9 min read · By Vishnu Nair
+November 29, 2026 · 9 min read · By Vishnu Nair
 What we checked and what we didn't: see how we checked this guide.
 Key takeaways
 - ChatGPT is good at rewording, but it can't know what's true about your career. You supply the facts; it supplies the speed.
@@ -1927,7 +1901,7 @@ URL: https://flower-resume.com/blog/how-to-find-keywords-in-a-job-description
 
 ATS & Keywords
 # Resume Keywords: How to Find the Right Ones in Any Job Description
-Updated December 9, 2026 · 7 min read · By Vishnu Nair
+November 29, 2026 · 7 min read · By Vishnu Nair
 Key takeaways
 - Resume keywords are the hard skills, tools, certifications and job titles a posting asks for, in the posting's own spelling.
 - Split the ad into required and nice-to-have, then rank keywords by how often and how early they appear.
